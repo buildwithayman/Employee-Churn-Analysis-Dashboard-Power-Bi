@@ -2,6 +2,8 @@
 
 📊 Employee Churn Analysis Dashboard | Power BI Project
 
+Live project link:https://www.linkedin.com/posts/mohdaymankhan_powerbi-hranalytics-employeeattrition-ugcPost-7439226666574323713-fEFz?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD6lchMB1GhXggGRvMK9EYtTLmv7N8IqeCI
+
 Excited to share my latest Employee Churn Analysis Dashboard built using Power BI, where I analyzed employee attrition trends to identify patterns across departments, salary levels, and demographics.
 
 This dashboard is designed to help organizations understand why employees leave and which factors contribute most to attrition, enabling data-driven HR decisions.
